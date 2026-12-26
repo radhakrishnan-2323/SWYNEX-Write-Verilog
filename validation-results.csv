@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (reset=0 enable=1 a=1 b=1),1,1,PASS,simulation.log line V-T01
+T02,Missing or empty input (input_a unknown; reset=0 enable=1 b=1),x (unknown),x,PASS,simulation.log line V-T02
+T03,Constraint violation (synthetic record claims output 1 while reset=1),0 (claim rejected),0,PASS,simulation.log line V-T03
